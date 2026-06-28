@@ -1,0 +1,1 @@
+// Centralized schema and mock data
