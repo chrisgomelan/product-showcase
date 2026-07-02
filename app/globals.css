@@ -142,7 +142,7 @@
 @utility animate-marquee {
   display: flex; 
   width: max-content;
-  animation: marquee 60s linear infinite;
+  animation: marquee 90s linear infinite;
 }
 
 @keyframes marquee {

@@ -14,6 +14,22 @@ export interface NicheConfiguration {
         accent: string; // Accent color for highlights and call-to-action elements (e.g., "#FFC300")
         fontFamily: string; // Optional font family for the website (e.g., "Arial, sans-serif")
     }
+    hero: {
+        badgeText: string; // Text for the badge in the hero section (e.g., "New Arrival")
+        firstPhrase: string; // First phrase of the hero section (e.g., "Discover the Future of Tech")
+        secondPhrase: string;
+        description: string; // Description text for the hero section (e.g., "Explore our latest gadgets and innovations.")
+        button1Text: string; // Text for the call-to-action button in the hero section (e.g., "Shop Now")
+        button1Link?: string; // Optional link for the call-to-action button (e.g., "/products")
+        button2Text?: string; // Optional text for a second call-to-action button (e.g., "Learn More")
+        button2Link?: string; // Optional link for the second call-to-action button (e.g., "/about")
+        heroTopleftImage: string; // URL for the top-left image in the hero section
+        heroToprightImage: string; // URL for the top-right image in the hero section
+        heroBottomleftImage: string; // URL for the bottom-left image in the hero section
+        heroBottomrightImage: string; // URL for the bottom-right image in the hero section
+        heroMiddleleftImage: string; // URL for the middle-left image in the hero section
+        heroMiddlerightImage: string; // URL for the middle-right image in the hero section
+    }
 }
 
 
@@ -39,5 +55,22 @@ export const siteConfig: NicheConfiguration = {
         surfaceColor: "#F5F5F5",
         accent: "#9A96B0",
         fontFamily: "Arial, sans-serif", // Optional: Specify a font family
+    },
+    hero: {
+        badgeText: "Freshly Crafted",
+        firstPhrase: "Acquire Unique",
+        secondPhrase: "Ready-to-Ship Handmade Crafts",
+        description: "Explore our collection of unique, handcrafted items that bring warmth and character to your home.",
+        button1Text: "Explore Products",
+        button1Link: "/products",
+        button2Text: "Request Custom Orders",
+        button2Link: "/custom-orders",
+        heroTopleftImage: "/images/hero/1.webp",
+        heroToprightImage: "/images/hero/3.webp",
+        heroBottomleftImage: "/images/hero/2.webp",
+        heroBottomrightImage: "/images/hero/7.webp",
+        heroMiddleleftImage: "/images/hero/4.webp",
+        heroMiddlerightImage: "/images/hero/5.webp",
+
     }
 }
