@@ -6,7 +6,7 @@ export default function Navbar() {
 
    return (
     
-    <nav className="flex sticky top-0 z-1 items-center px-10 justify-between p-4 bg-white shadow-md dark:bg-gray-800">
+    <nav className="flex sticky top-0 z-20 items-center px-10 justify-between p-4 bg-white shadow-md dark:bg-gray-800">
    
       <ul className="flex justify-center space-x-10">
         <li><a href="#" className="text-primary outline-none uppercase tracking-widest font-extrabold hover:text-primary-hover transition duration-300">Home</a></li>
