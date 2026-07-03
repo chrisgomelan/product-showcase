@@ -28,7 +28,7 @@ export default function FeaturedProducts() {
 
     
     return(
-        <section className="bg-primary py-15">
+        <section className="bg-primary py-20 relative overflow-hidden">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <span className="text-2xl font-medium text-white">Products</span>
                 <h2 className="text-7xl md:text-6xl sm:text-5xl font-extrabold text-white mb-8">Our Featured Curation</h2>
@@ -43,7 +43,7 @@ export default function FeaturedProducts() {
         
             <Carousel className="w-[90%] mx-auto"  setApi={setApi} orientation="horizontal" opts={{loop: true}}>
 
-                <CarouselContent className="py-3">
+                <CarouselContent>
                     { featuredProducts.map((product, index) => (
                         <CarouselItem key={product.id} className={cn("size-full w-full flex-shrink-0 flex items-center justify-center")}>
                            {/* Decorative Blob Shape */}
