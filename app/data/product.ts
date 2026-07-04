@@ -2,6 +2,7 @@ export interface Product {
     id: string;
     name: string;
     description: string;
+    slug: string;
     price: number;
     imageUrl: string;
     badge?: string; // Optional badge property
@@ -43,6 +44,7 @@ export const products: Product[] = [
         id: 'product-1',
         name: 'Sunflower Bouquet',
         description: 'A vibrant bouquet of sunflowers, perfect for brightening any space.',
+        slug: 'sunflower-bouquet',
         price: 29.99,
         imageUrl: '/images/hero/1.webp',
         badge: 'New',
@@ -54,6 +56,7 @@ export const products: Product[] = [
         id: 'product-2',
         name: 'Handcrafted Wooden Bowl',
         description: 'A beautifully handcrafted wooden bowl made from sustainable materials.',
+        slug: 'handcrafted-wooden-bowl',
         price: 49.99,
         imageUrl: '/images/hero/2.webp',
         categoryId: 'category-3',
@@ -64,6 +67,7 @@ export const products: Product[] = [
         id: 'product-3',
         name: 'Checkered Tulip Mug Rug',
         description: 'A charming mug rug featuring a checkered tulip design, perfect for your morning coffee.',
+        slug: 'checkered-tulip-mug-rug',
         price: 19.99,
         imageUrl: '/images/hero/3.webp',
         badge: 'Limited Edition',
@@ -75,6 +79,7 @@ export const products: Product[] = [
         id: 'product-4',
         name: 'Botanical Wall Art',
         description: 'A stunning piece of wall art featuring hand-painted botanical illustrations.',
+        slug: 'botanical-wall-art',
         price: 79.99,
         imageUrl: '/images/hero/4.webp',
         badge: 'Bestseller',
@@ -86,6 +91,7 @@ export const products: Product[] = [
         id: 'product-5',
         name: 'Checkered Tulip Mug Rug',
         description: 'A charming mug rug featuring a checkered tulip design, perfect for your morning coffee.',
+        slug: 'checkered-tulip-mug-rug-2',
         price: 19.99,
         imageUrl: '/images/hero/5.webp',
         badge: 'Limited Edition',
@@ -97,6 +103,7 @@ export const products: Product[] = [
         id: 'product-6',
         name: 'Checkered Tulip Mug Rug',
         description: 'A charming mug rug featuring a checkered tulip design, perfect for your morning coffee.',
+        slug: 'checkered-tulip-mug-rug-3',
         price: 19.99,
         imageUrl: '/images/hero/6.webp',
         badge: 'Limited Edition',
@@ -108,6 +115,7 @@ export const products: Product[] = [
         id: 'product-7',
         name: 'Checkered Tulip Mug Rug',
         description: 'A charming mug rug featuring a checkered tulip design, perfect for your morning coffee.',
+        slug: 'checkered-tulip-mug-rug-4',
         price: 19.99,
         imageUrl: '/images/hero/7.webp',
         badge: 'Limited Edition',

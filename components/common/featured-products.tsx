@@ -8,6 +8,7 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 
 export default function FeaturedProducts() {
 
+
    const [api, setApi] = useState<CarouselApi | null>(null);
 
     const [featuredProducts, setFeaturedProducts] = useState(products.filter(product => product.isFeatured));
@@ -25,8 +26,8 @@ export default function FeaturedProducts() {
 
         
     }, [api]);
-
-    
+    console.log(products)
+ 
     return(
         <section className="bg-primary py-20 relative overflow-hidden">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -83,7 +84,7 @@ export default function FeaturedProducts() {
                                     {   "scale-100": index === currentIndex - 1,
                                         "scale-90 opacity-50": index !== currentIndex - 1
                                     }
-                                )}><a href="/products/{product.id}" className="text-primary no-underline">View Product</a></button>
+                                )}><a href={`/products/${product.slug}`} className="text-primary no-underline">View Product</a></button>
                             )}
                             </div>
                         </CarouselItem>
