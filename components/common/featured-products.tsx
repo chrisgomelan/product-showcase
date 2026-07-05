@@ -95,7 +95,7 @@ export default function FeaturedProducts() {
                                     {   "scale-100": index === currentIndex - 1,
                                         "scale-90 opacity-50": index !== currentIndex - 1
                                     }
-                                )}><a href={`/products/${product.slug}`} className="text-primary no-underline">View Product</a></button>
+                                )}><a href={`/product/${product.slug}`} className="text-primary no-underline">View Product</a></button>
                             )}
                             </div>
                         </CarouselItem>
