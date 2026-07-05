@@ -4,6 +4,8 @@ import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/app/data/siteConfig";
 import { cn } from "@/lib/utils";
+import Navbar from "@/components/layout/navbar";
+import UpperNav from "@/components/layout/upper-nav";
 
 const PlayFair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
 const PlusJakartaSans = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-plus-jakarta-sans" });
@@ -38,6 +40,8 @@ export default function RootLayout({
       style={colorVariables}
     >
       <body className="min-h-full flex flex-col bg-surface text-primary">
+        <UpperNav />
+        <Navbar />
         {children}
       </body>
     </html>

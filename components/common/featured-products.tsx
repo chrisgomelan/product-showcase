@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 import { products, categories } from "@/app/data/product";
+import { ArrowRight, ArrowLeft } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from "@/components/ui/carousel";
 
 
@@ -23,11 +24,21 @@ export default function FeaturedProducts() {
         api.on("select", () => {
             setCurrentIndex(api.selectedScrollSnap() + 1);  
         })
-
         
     }, [api]);
-    console.log(products)
- 
+
+
+    // Handlers for Next and Previous buttons
+    const handleNext = useCallback(() => {
+        if (!api) return;
+        api.scrollNext();
+    }, [api]);
+
+    const handlePrev = useCallback(() => {
+        if (!api) return;
+        api.scrollPrev();
+    }, [api]);
+
     return(
         <section className="bg-primary py-20 relative overflow-hidden">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -80,7 +91,7 @@ export default function FeaturedProducts() {
                                 )}>{product.description}</p>
                                 {
                                    index === currentIndex - 1 && (
-                                <button className={cn("bg-white text-primary font-semibold py-2 px-4 rounded-md transition-transform duration-300 ease-in-out",
+                                <button className={cn("bg-white cursor-pointer text-primary font-semibold py-2 px-4 rounded-md transition-transform duration-300 ease-in-out",
                                     {   "scale-100": index === currentIndex - 1,
                                         "scale-90 opacity-50": index !== currentIndex - 1
                                     }
@@ -91,20 +102,10 @@ export default function FeaturedProducts() {
                     ))}            
                 </CarouselContent>
                 
-                {/*Carousel Next and Prev Indicators */}
-                    <div className="">
-                    <CarouselPrevious className="cursor-pointer h-14 w-14" variant="default" size="icon-lg"> 
-                       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-10 h-10">
-                            <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
-                        </svg>
-                    </CarouselPrevious>
-
-                    <CarouselNext className="cursor-pointer h-14 w-14" variant="default" size="icon-lg">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-10 h-10">
-                            <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
-                        </svg>
-                    </CarouselNext>
-                    </div>
+                
+               <img src="/images/arrow.webp" alt="Previous" className="absolute rotate-180 hover:scale-110 h-20 w-16 top-1/2 -left-10 transform -translate-y-1/2 text-white cursor-pointer z-10" onClick={handlePrev}/>
+               <img src="/images/arrow.webp" alt="Next" className="absolute hover:scale-110  h-20 w-16 top-1/2 -right-10 transform -translate-y-1/2 text-white cursor-pointer z-10" onClick={handleNext}/>
+                    
 
                    {/* Carousel Indicators */}
                    <span className="flex items-center justify-center text-white text-lg font-medium mt-4">

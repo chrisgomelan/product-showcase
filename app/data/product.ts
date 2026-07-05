@@ -9,6 +9,12 @@ export interface Product {
     categoryId: string; // Reference to the category this product belongs to
     isFeatured?: boolean; // Optional property to indicate if the product is featured
     status?: 'available' | 'made-to-order' | 'out-of-stock'; // Optional status property
+    details?: {
+        dimensions: string;
+        materials: string;
+        careInstructions: string;
+    },
+    designStory?: string; // Optional property for the design story of the product
 };
 
 export interface Category {
@@ -50,7 +56,13 @@ export const products: Product[] = [
         badge: 'New',
         categoryId: 'category-2',
         isFeatured: true,
-        status: 'available'
+        status: 'available',
+        details: {
+            dimensions: 'Height: 12 inches, Width: 8 inches',
+            materials: 'Fresh sunflowers, floral foam, and a decorative vase',
+            careInstructions: 'Keep in a cool place and change water every 2 days'
+        },
+        designStory: 'This sunflower bouquet was inspired by the warmth and positivity of summer. Each flower is carefully selected and arranged to create a cheerful display that brings joy to any room.'
     },
     {
         id: 'product-2',
@@ -61,7 +73,13 @@ export const products: Product[] = [
         imageUrl: '/images/hero/2.webp',
         categoryId: 'category-3',
         isFeatured: true,
-        status: 'available'
+        status: 'available',
+        details: {
+            dimensions: 'Diameter: 10 inches, Height: 4 inches',
+            materials: 'Sustainably sourced hardwood',
+            careInstructions: 'Wipe clean with a damp cloth and avoid direct sunlight'
+        },
+        designStory: 'This wooden bowl is a testament to the craftsmanship of our artisans. Each piece is hand-carved and finished to highlight the natural beauty of the wood, making it a unique addition to any home.'
     },
     {
         id: 'product-3',
@@ -73,7 +91,13 @@ export const products: Product[] = [
         badge: 'Limited Edition',
         categoryId: 'category-1',
         isFeatured: true,
-        status: 'available'
+        status: 'available',
+        details: {
+            dimensions: 'Diameter: 12 inches, Height: 6 inches',
+            materials: 'High-quality cotton and polyester',
+            careInstructions: 'Machine washable, tumble dry low heat'
+        },
+        designStory: 'This checkered tulip mug rug is designed to add a touch of whimsy to your kitchen or living space. The vibrant colors and charming pattern make it a delightful conversation starter.'
     },
     {
         id: 'product-4',
@@ -85,7 +109,13 @@ export const products: Product[] = [
         badge: 'Bestseller',
         categoryId: 'category-2',
         isFeatured: true,
-        status: 'available'
+        status: 'available',
+        details: {
+            dimensions: 'Height: 24 inches, Width: 18 inches',
+            materials: 'Canvas, acrylic paints, and protective varnish',
+            careInstructions: 'Dust with a soft cloth and avoid direct sunlight'
+        },
+        designStory: 'This botanical wall art piece captures the beauty of nature through intricate hand-painted illustrations. Each stroke is carefully applied to create a lifelike representation of flora, making it a perfect addition to any home decor.'
     },
     {
         id: 'product-5',
@@ -97,7 +127,13 @@ export const products: Product[] = [
         badge: 'Limited Edition',
         categoryId: 'category-1',
         isFeatured: true,
-        status: 'available'
+        status: 'available',
+        details: {
+            dimensions: 'Diameter: 12 inches, Height: 6 inches',
+            materials: 'High-quality cotton and polyester',
+            careInstructions: 'Machine washable, tumble dry low heat'
+        },
+        designStory: 'This checkered tulip mug rug is designed to add a touch of whimsy to your kitchen or living space. The vibrant colors and charming pattern make it a delightful conversation starter.'
     },
     {
         id: 'product-6',
@@ -109,7 +145,13 @@ export const products: Product[] = [
         badge: 'Limited Edition',
         categoryId: 'category-1',
         isFeatured: true,
-        status: 'available'
+        status: 'available',
+        details: {
+            dimensions: 'Diameter: 12 inches, Height: 6 inches',
+            materials: 'High-quality cotton and polyester',
+            careInstructions: 'Machine washable, tumble dry low heat'
+        },
+        designStory: 'This checkered tulip mug rug is designed to add a touch of whimsy to your kitchen or living space. The vibrant colors and charming pattern make it a delightful conversation starter.'
     },
     {
         id: 'product-7',
@@ -121,7 +163,31 @@ export const products: Product[] = [
         badge: 'Limited Edition',
         categoryId: 'category-1',
         isFeatured: true,
-        status: 'available'
+        status: 'available',
+        details: {
+            dimensions: 'Diameter: 12 inches, Height: 6 inches',
+            materials: 'High-quality cotton and polyester',
+            careInstructions: 'Machine washable, tumble dry low heat'
+        },
+        designStory: 'This checkered tulip mug rug is designed to add a touch of whimsy to your kitchen or living space. The vibrant colors and charming pattern make it a delightful conversation starter.'
+    },
+    {
+        id: 'product-8',
+        name: 'Checkered Tulip Mug Rug',
+        description: 'A charming mug rug featuring a checkered tulip design, perfect for your morning coffee.',
+        slug: 'checkered-tulip-mug-rug-5',
+        price: 19.99,
+        imageUrl: '/images/hero/8.webp',
+        badge: 'Limited Edition',
+        categoryId: 'category-1',
+        isFeatured: true,
+        status: 'available',
+        details: {
+            dimensions: 'Diameter: 12 inches, Height: 6 inches',
+            materials: 'High-quality cotton and polyester',
+            careInstructions: 'Machine washable, tumble dry low heat'
+        },
+        designStory: 'This checkered tulip mug rug is designed to add a touch of whimsy to your kitchen or living space. The vibrant colors and charming pattern make it a delightful conversation starter.'
     }
 
 
